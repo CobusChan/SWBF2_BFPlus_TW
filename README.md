@@ -1,4 +1,5 @@
 # Battlefront Plus 繁體中文（zh-TW）翻譯
+##IF you don't know ask AI LOL
 
 [繁體中文 README](README.zh-TW.md) · English below
 
