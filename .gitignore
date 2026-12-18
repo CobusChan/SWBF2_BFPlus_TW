@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+
+# Local machine backups / PoC patched binaries (do not redistribute)
+backup/
+*.orig
+*.bak
+
+# Temporary / local files
+collection.json
+data/_*
+data/*.log
+data/*.err
+*.tmp
